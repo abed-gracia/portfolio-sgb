@@ -1,13 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <title>Abed Gracia — Portfolio GTB · Smart & Green Building</title>
+    <meta
+      name="description"
+      content="Portfolio d'Abed Gracia, technicien GTB (BACnet, LonWorks, Honeywell) en Master Smart & Green Building à l'ESIEE-IT : projets, compétences et parcours."
+    />
+    <meta name="theme-color" content="#0b6b5b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Applique le thème enregistré AVANT l'affichage, pour éviter un flash blanc
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
