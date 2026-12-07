@@ -24,14 +24,42 @@
     "periode": "2023 – 2024",
     "type": "experience",
     "titre": "Technicien GTB (CDI)",
-    "lieu": "",
-    "description": "D'octobre 2023 à juillet 2024 : interventions sur des installations de gestion technique du bâtiment."
+    "lieu": "Cyrisea",
+    "description": "D'octobre 2023 à juillet 2024 : architecture GTB, schémas de raccordement, adressage IP, premiers programmes Schneider."
+  },
+  {
+    "periode": "2022 – 2023",
+    "type": "experience",
+    "titre": "Technicien GTB en alternance",
+    "lieu": "Systechmar",
+    "description": "Première année dans la GTB : découverte de la mise en service d'automates Distech."
   },
   {
     "periode": "2022 – 2023",
     "type": "formation",
-    "titre": "Licence professionnelle en alternance",
-    "lieu": "",
-    "description": "Première année dans la GTB, en entreprise."
+    "titre": "Licence professionnelle GMIE",
+    "lieu": "UPEC, Lieusaint — en alternance",
+    "description": "Licence en alternance, en parallèle de mon poste de technicien GTB chez Systechmar."
+  },
+  {
+    "periode": "2021",
+    "type": "experience",
+    "titre": "Stage technicien de maintenance",
+    "lieu": "Sodexo",
+    "description": "Mai et juin 2021 : maintenance préventive et corrective."
+  },
+  {
+    "periode": "2020 – 2022",
+    "type": "formation",
+    "titre": "BTS Maintenance des systèmes, option énergétiques et fluidiques",
+    "lieu": "Lycée Maximilien Perret",
+    "description": "Chauffage, ventilation, climatisation et fluides : les bases du métier, côté installations."
+  },
+  {
+    "periode": "2015 – 2017",
+    "type": "formation",
+    "titre": "Bac STI2D, spécialité Systèmes d'information et numérique",
+    "lieu": "Lycée Gustave Monod",
+    "description": "Puis une formation d'administration réseaux (2017-2018) et une année de licence de mathématiques-informatique (Paris 13)."
   }
 ]

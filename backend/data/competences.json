@@ -2,37 +2,105 @@
   {
     "groupe": "Smart Building — GTB",
     "items": [
-      { "nom": "BACnet", "niveau": 3 },
-      { "nom": "LonWorks", "niveau": 3 },
-      { "nom": "Honeywell CARE (Excel 10, Excel 800)", "niveau": 3 },
-      { "nom": "NL Facilities", "niveau": 3 },
-      { "nom": "Supervision (EBI, ComfortPoint Open)", "niveau": 2 },
-      { "nom": "Diagnostic de régulation CVC", "niveau": 3 }
+      {
+        "nom": "BACnet",
+        "niveau": 3
+      },
+      {
+        "nom": "LonWorks",
+        "niveau": 3
+      },
+      {
+        "nom": "Honeywell CARE (Excel 10, Excel 800)",
+        "niveau": 3
+      },
+      {
+        "nom": "NL Facilities",
+        "niveau": 3
+      },
+      {
+        "nom": "Supervision (EBI, ComfortPoint Open)",
+        "niveau": 2
+      },
+      {
+        "nom": "Diagnostic de régulation CVC",
+        "niveau": 3
+      },
+      {
+        "nom": "Architecture GTB et schémas de raccordement (Visio)",
+        "niveau": 3
+      },
+      {
+        "nom": "Réseaux et adressage IP",
+        "niveau": 2
+      },
+      {
+        "nom": "Automates Schneider et Distech",
+        "niveau": 1
+      }
     ]
   },
   {
     "groupe": "Green Building — Énergie",
     "items": [
-      { "nom": "Décret BACS et décret tertiaire", "niveau": 2 },
-      { "nom": "Confort d'été et rafraîchissement passif", "niveau": 2 },
-      { "nom": "Analyse fonctionnelle CVC", "niveau": 2 }
+      {
+        "nom": "Maintenance préventive et corrective CVC",
+        "niveau": 2
+      },
+      {
+        "nom": "Décret BACS et décret tertiaire",
+        "niveau": 2
+      },
+      {
+        "nom": "Confort d'été et rafraîchissement passif",
+        "niveau": 2
+      },
+      {
+        "nom": "Analyse fonctionnelle CVC",
+        "niveau": 2
+      }
     ]
   },
   {
     "groupe": "Web et outils",
     "items": [
-      { "nom": "Git et GitHub", "niveau": 1 },
-      { "nom": "React + Vite", "niveau": 1 },
-      { "nom": "Node.js + Express (API JSON)", "niveau": 1 },
-      { "nom": "Prompts IA (méthode RCTCF)", "niveau": 2 }
+      {
+        "nom": "Git et GitHub",
+        "niveau": 1
+      },
+      {
+        "nom": "React + Vite",
+        "niveau": 1
+      },
+      {
+        "nom": "Node.js + Express (API JSON)",
+        "niveau": 1
+      },
+      {
+        "nom": "Prompts IA (méthode RCTCF)",
+        "niveau": 2
+      },
+      {
+        "nom": "Pack Office (Excel, Word, PowerPoint)",
+        "niveau": 2
+      }
     ]
   },
   {
     "groupe": "Gestion de projet",
     "items": [
-      { "nom": "Travail en équipe pluridisciplinaire", "niveau": 3 },
-      { "nom": "Cadrage et note de cadrage", "niveau": 2 },
-      { "nom": "Pitch et présentation orale", "niveau": 2 }
+      {
+        "nom": "Travail en équipe pluridisciplinaire",
+        "niveau": 3
+      },
+      {
+        "nom": "Cadrage et note de cadrage",
+        "niveau": 2
+      },
+      {
+        "nom": "Pitch et présentation orale",
+        "niveau": 2
+      }
     ]
   }
 ]
