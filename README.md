@@ -3,7 +3,7 @@
 Technicien GTB depuis 2022 (BACnet, LonWorks, Honeywell) et apprenti en Master Smart & Green Building à l'ESIEE-IT.
 Ce site présente mes projets, mes compétences et mon parcours.
 
-**Site en ligne :** https://portfolio-abed.vercel.app  ← *remplacer par l'adresse donnée par Vercel*
+**Site en ligne :** https://portfolio-sgb-six.vercel.app (API : https://portfolio-api-abed.vercel.app)
 
 ## Stack
 
