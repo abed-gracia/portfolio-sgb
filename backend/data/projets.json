@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "pilotis",
+    "titre": "Pilotis : la GTB ouverte pour les petits bâtiments tertiaires",
+    "resume": "Projet d'entreprise à l'ESIEE-IT : une box ouverte (BACnet, Modbus, LonWorks), une web app de suivi horaire et un technicien GTB à distance.",
+    "annee": 2026,
+    "tags": ["GTB", "Énergie", "Web"],
+    "technos": ["BACnet", "Modbus", "LonWorks", "Décret BACS", "Web app"],
+    "image": "/images/projets/pilotis.webp",
+    "imageAlt": "Schéma : une box reliée aux équipements CVC d'un immeuble envoie la consommation horaire vers un tableau de bord",
+    "cadre": "École — programme entrepreneuriat",
+    "role": "Expert GTB terrain : conception technique de la box et du raccordement aux sites",
+    "contexte": "D'ici le 1er janvier 2030, le décret BACS impose un système de pilotage dans tout bâtiment tertiaire de plus de 70 kW, et le décret tertiaire vise −40 % de consommation en 2030. Les petits bâtiments reçoivent des devis pensés pour de grands sites et n'ont personne sur place pour exploiter une GTB.",
+    "realisations": [
+      "Persona client construit : un immeuble de bureaux de 1 500 m² et 180 kW, suivi par une seule gestionnaire pour 12 bâtiments.",
+      "Offre définie : une box ouverte qui se branche sur la régulation existante, une web app de suivi heure par heure et un pilotage à distance par un technicien GTB.",
+      "Maquette de la web app : consommation horaire, état de conformité BACS et alerte en clair, par exemple « la CTA du 3e étage tourne la nuit ».",
+      "Volet numérique responsable : uniquement les données horaires demandées par le décret, réutilisation des automates existants, application web légère."
+    ],
+    "resultat": "Un pitch de 9 diapositives et une maquette de démonstration, préparés pour le 23 novembre 2026 (programme DEI de l'ESIEE-IT)."
+  },
+  {
+    "slug": "recontrol",
+    "titre": "ReControl : un droit de recours face aux décisions automatisées",
+    "resume": "Project Lab en équipe de 6 : permettre aux occupants de contester une décision de la GTB, grâce à une télécommande virtuelle.",
+    "annee": 2026,
+    "tags": ["GTB", "Data", "Web"],
+    "technos": ["GTB", "ABB LIZ", "doGATE", "BACnet", "Questionnaire"],
+    "image": "/images/projets/recontrol.webp",
+    "imageAlt": "Illustration : un occupant utilise une télécommande virtuelle sur son téléphone pour demander un réglage à la GTB",
+    "cadre": "École — Project Lab ESIEE-IT",
+    "role": "Référent GTB d'une équipe pluridisciplinaire (2 GTB, 2 cybersécurité, 2 ILMSI)",
+    "contexte": "Dans un bâtiment intelligent, la GTB décide seule de la température, de la ventilation ou de l'éclairage. Quand une décision ne convient pas, l'occupant n'a souvent aucun moyen de la contester, ni même de comprendre pourquoi elle a été prise.",
+    "realisations": [
+      "Cadrage du problème et des parties prenantes, présenté en Commission 1 le 21 octobre 2026.",
+      "Enquête auprès des usagers : questionnaire diffusé et analysé (9 réponses).",
+      "Choix d'une télécommande virtuelle comme canal de recours : piste LIZ d'ABB, hébergée dans l'automate doGATE et reliée à la GTB en BACnet.",
+      "Note de cadrage, planning et dossier de preuves en ligne pour la Commission 2."
+    ],
+    "resultat": "9 réponses au questionnaire usagers et une piste technique réaliste : une télécommande virtuelle qui s'intègre à une GTB BACnet existante."
+  },
+  {
+    "slug": "confort-ete",
+    "titre": "Confort d'été sans climatisation dans un bâtiment d'école",
+    "resume": "Étude de cas : viser 26 °C en été avec 5 CTA, sans réseau d'eau glacée et sans toucher à la façade.",
+    "annee": 2026,
+    "tags": ["Énergie", "GTB", "IoT"],
+    "technos": ["CTA", "Adiabatique indirect", "Brasseurs d'air", "Shelly Pro 2PM", "BACnet"],
+    "image": "/images/projets/confort-ete.webp",
+    "imageAlt": "Coupe d'un bâtiment : air frais de nuit, brasseur d'air au plafond et store intérieur côté soleil",
+    "cadre": "École — projet de groupe",
+    "role": "Étude technique et analyse fonctionnelle GTB",
+    "contexte": "Murs en béton, 5 centrales de traitement d'air, 2 chaudières gaz et aucun réseau d'eau glacée. Les murs végétaux et les modifications de façade ont été refusés pour des raisons architecturales : il fallait des solutions invisibles de l'extérieur et peu coûteuses.",
+    "realisations": [
+      "Surventilation nocturne par les CTA existantes, avec bypass du récupérateur, pour évacuer la chaleur stockée dans le béton.",
+      "Rafraîchissement adiabatique indirect sur l'air extrait : contrôle de la compatibilité des échangeurs et de l'alimentation en eau.",
+      "Brasseurs d'air de 20 à 70 W pour 2 à 4 °C de moins en température ressentie, et stores intérieurs réfléchissants automatisés à petit budget.",
+      "Analyse fonctionnelle GTB : liste des points BACnet et 6 séquences (saison, jour, nuit, hygiène, sécurités, suivi)."
+    ],
+    "resultat": "Objectif fixé : 26 °C d'air (seuil du Code de l'énergie), soit environ 25 °C ressentis avec les brasseurs, sans installer de production de froid."
+  },
+  {
+    "slug": "depannage-gtb",
+    "titre": "Dépannage GTB en exploitation sur sites tertiaires",
+    "resume": "En alternance : diagnostics sur régulateurs Honeywell (Excel 10, Excel 800), réseaux LonWorks et supervision EBI.",
+    "annee": 2026,
+    "tags": ["GTB", "Data"],
+    "technos": ["Honeywell CARE", "Excel 800", "Excel 10", "NL Facilities", "EBI", "LonWorks"],
+    "image": "/images/projets/depannage-gtb.webp",
+    "imageAlt": "Illustration : courbes de température et état d'une pompe sur un écran de supervision",
+    "cadre": "Entreprise — alternance",
+    "role": "Technicien GTB en alternance",
+    "contexte": "Sur des sites tertiaires en exploitation, une anomalie de régulation coûte en confort et en énergie. Il faut trouver la vraie cause (programme, réseau, câblage ou capteur) sans dégrader l'installation.",
+    "realisations": [
+      "Permutation de deux pompes : bon bloc logique identifié dans CARE, cycle de test de 5 minutes, basculement forcé et validé.",
+      "Groupe froid resté en mode hiver en août : condition circulaire trouvée dans la table de commutation (seuil d'eau glacée à 6 °C), correction soumise à validation.",
+      "Vanne neuve qui ne module pas : défaut de câblage identifié côté actionneur 2-10 V, et non côté automate.",
+      "Ventilo-convecteurs sans froid malgré 35 °C dans la pièce : contact de fenêtre resté « ouvert » repéré comme cause probable."
+    ],
+    "resultat": "Une méthode de diagnostic appliquée sur 4 cas réels : tests réversibles, forçages encadrés, aucune modification de programme sans validation."
+  }
+]

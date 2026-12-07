@@ -1,0 +1,37 @@
+[
+  {
+    "periode": "2025 – 2027",
+    "type": "formation",
+    "titre": "Master Manager en ingénierie informatique — Smart & Green Building",
+    "lieu": "ESIEE-IT, en alternance",
+    "description": "Titre RNCP niveau 7 (Bac+5). Projets : ReControl (Project Lab), Pilotis (entrepreneuriat), confort d'été."
+  },
+  {
+    "periode": "2025 – 2027",
+    "type": "experience",
+    "titre": "Technicien GTB en alternance",
+    "lieu": "Environnement Honeywell",
+    "description": "Exploitation et dépannage de GTB sur des sites tertiaires : CARE, Excel 10 et Excel 800, NL Facilities, supervision EBI."
+  },
+  {
+    "periode": "2024 – 2025",
+    "type": "experience",
+    "titre": "Technicien GTB",
+    "lieu": "",
+    "description": "De septembre 2024 à août 2025 : réglages et dépannages sur des installations BACnet et LonWorks."
+  },
+  {
+    "periode": "2023 – 2024",
+    "type": "experience",
+    "titre": "Technicien GTB (CDI)",
+    "lieu": "",
+    "description": "D'octobre 2023 à juillet 2024 : interventions sur des installations de gestion technique du bâtiment."
+  },
+  {
+    "periode": "2022 – 2023",
+    "type": "formation",
+    "titre": "Licence professionnelle en alternance",
+    "lieu": "",
+    "description": "Première année dans la GTB, en entreprise."
+  }
+]

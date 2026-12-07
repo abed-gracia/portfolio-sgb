@@ -1,0 +1,26 @@
+{
+  "nom": "Abed Gracia",
+  "titre": "Technicien GTB · Futur manager Smart & Green Building",
+  "accroche": "Je fais parler les GTB pour rendre les bâtiments plus confortables et plus sobres. Sur le terrain depuis 2022, en BACnet, LonWorks et Honeywell.",
+  "localisation": "Île-de-France",
+  "disponibilite": "Alternance M2 Smart & Green Building — ESIEE-IT, 2025-2027",
+  "email": "",
+  "linkedin": "",
+  "github": "",
+  "cv": "/cv-abed-gracia.pdf",
+  "chiffres": [
+    { "valeur": "2022", "libelle": "sur le terrain en GTB" },
+    { "valeur": "BACnet · LON", "libelle": "protocoles du quotidien" },
+    { "valeur": "Bac+5", "libelle": "Smart & Green Building, 2027" }
+  ],
+  "apropos": [
+    "Je travaille dans la gestion technique du bâtiment depuis 2022. J'ai commencé par une licence professionnelle en alternance, puis j'ai occupé deux postes de technicien GTB : réglages, diagnostics et dépannages sur des installations BACnet et LonWorks.",
+    "Aujourd'hui, je prépare en alternance le Master Smart & Green Building de l'ESIEE-IT (Bac+5, titre RNCP niveau 7). En entreprise, je diagnostique des régulateurs Honeywell sur des sites tertiaires. À l'école, je travaille sur la sobriété énergétique, le confort d'été et la place des occupants face aux décisions automatisées.",
+    "Mon objectif : faire le lien entre le terrain et le numérique, pour des GTB réellement utilisées, qui aident les bâtiments à respecter le décret BACS et le décret tertiaire."
+  ],
+  "langues": [
+    { "langue": "Français", "niveau": "courant" },
+    { "langue": "Anglais", "niveau": "technique (documentations, protocoles)" }
+  ],
+  "interets": ["Beatmaking (FL Studio)", "Musculation", "Voyages", "Bâtiments bas carbone"]
+}
